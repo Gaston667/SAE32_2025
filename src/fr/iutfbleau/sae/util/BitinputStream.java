@@ -1,3 +1,5 @@
+package fr.iutfbleau.sae.util;
+
 import java.io.IOException;
 import java.io.InputStream;
 

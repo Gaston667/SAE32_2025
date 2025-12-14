@@ -51,7 +51,7 @@ Objectif : Mise en place des fondations techniques
 |----------------|-------|----|
 | `BitInputStream.java` | Lecture bit par bit | US-D1 |
 | `BitOutputStream.java` | Écriture bit par bit | US-D2 |
-| `ByteUtils.java` | Conversion int octets | — |
+| `ByteUtils.java` | Conversion int octets | US-D3 et plus |
 | `FileUtils.java` | Méthodes utilitaires fichiers | US-U5 (indirect) |
 
 ### `src/vconverter/`
