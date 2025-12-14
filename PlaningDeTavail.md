@@ -18,8 +18,8 @@ Objectif : Mise en place des fondations techniques
 
 | US       | Assigné | Statut |     | Description |
 |----------|---------|--------|-----|-------------|
-| US-D1    | AD      | TODO   | 🟥 | Implémenter BitInputStream (lecture bit par bit) |
-| US-D2    | AD      | TODO   | 🟥 | Implémenter BitOutputStream (écriture bit par bit) |
+| US-D1    | AD      | TODO   | 🟩 | Implémenter BitInputStream (lecture bit par bit) |
+| US-D2    | AD      | TODO   | 🟩 | Implémenter BitOutputStream (écriture bit par bit) |
 | US-D3    | AD      | TODO   | 🟥 | Générer les tables de fréquences RGB |
 | US-D4    | AD      | TODO   | 🟥 | Construire l’arbre Huffman |
 | US-D5    | AA      | TODO   | 🟥 | Générer les codes Huffman |
@@ -51,7 +51,7 @@ Objectif : Mise en place des fondations techniques
 |----------------|-------|----|
 | `BitInputStream.java` | Lecture bit par bit | US-D1 |
 | `BitOutputStream.java` | Écriture bit par bit | US-D2 |
-| `ByteUtils.java` | Conversion int ↔ octets | — |
+| `ByteUtils.java` | Conversion int octets | — |
 | `FileUtils.java` | Méthodes utilitaires fichiers | US-U5 (indirect) |
 
 ### `src/vconverter/`
