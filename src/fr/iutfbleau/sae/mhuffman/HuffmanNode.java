@@ -24,8 +24,16 @@ public class HuffmanNode{
 	}
 
 	public boolean isLead(HuffmanNode f){
-		// retourner vraie : cas de base !!
-		return true;
+		// on est une feuille si on a pas de fils gauche et ni de fils droit !
+		boolean b = true;
+
+		if(this.left == null && this.right == null){
+			b = true;
+		}else{
+			b = false;
+		}
+
+		return b;
 	}
 
 	// ajouter d'autres méthode tel que les getters par exemple !!!
