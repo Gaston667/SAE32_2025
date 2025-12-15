@@ -30,4 +30,22 @@ public class HuffmanTree{
 
 		*/
 	}
+
+	public Map<Integer,String> generateCodes(){ 
+		// methode recursive : appliquer à chaque branche de l'abre , chaque feuille !!!
+		// 1 - trouver cas de base + comment generer les codes : 
+
+		/*
+		il nous faut differencier plusieurs cas si c'est la racine de l'abre 
+		et surtout si on met zero ou 1 selon si le fils droit ou gauche 
+
+		*/
+		// le type des clés et valeurs sont susceptibles de changer : 
+		Map<Integer,String> dictionnaire = new HashMap<>();
+
+
+
+
+		return dictionnaire;
+	}
 }

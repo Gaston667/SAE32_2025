@@ -1,5 +1,5 @@
 public class HuffmanNode{
-	private int value;
+	private char value;
 	private int frequence;
 
 	private HuffmanNode left;
@@ -7,7 +7,7 @@ public class HuffmanNode{
 
 
 
-	public HuffmanNode(int v,int f){
+	public HuffmanNode(char v,int f){
 		this.value = v;
 		this.frequence = f;
 		this.right = null;
