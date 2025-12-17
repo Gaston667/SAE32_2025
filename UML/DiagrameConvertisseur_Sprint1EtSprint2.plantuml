@@ -51,11 +51,14 @@ package mhuffman {
     }
 
     class HuffmanNode #aliceblue {
-        + value : int
-        + frequency : int
-        + left : HuffmanNode
-        + right : HuffmanNode
-        + isLeaf()
+        - value : int
+        - frequency : int
+        - left : HuffmanNode
+        - right : HuffmanNode
+        + setLeft(HuffmanNode lef): void
+        + setRight(HuffmanNode rig): void
+        + isLead(HuffmanNode f): boolean
+        + getFrequence(): int
     }
 
     class HuffmanTree #aliceblue {
