@@ -113,6 +113,20 @@ Le projet doit inclure :
 
 ---
 
+## Classes Java
+
+Les classes Java utilisées dans le projet :
+
+- [BitinputStream](src/fr/iutfbleau/sae/util/BitinputStream.java)
+- [BitOutputStream](src/fr/iutfbleau/sae/util/BitOutputStream.java)
+- [ByteUtils](src/fr/iutfbleau/sae/util/ByteUtils.java)
+- [CanonicalCode](src/fr/iutfbleau/sae/mhuffman/CanonicalCode.java)
+- [FrequencyTable](src/fr/iutfbleau/sae/mhuffman/FrequencyTable.java)
+- [HuffmanNode](src/fr/iutfbleau/sae/mhuffman/HuffmanNode.java)
+- [HuffmanTree](src/fr/iutfbleau/sae/mhuffman/HuffmanTree.java)
+
+---
+
 ## Rapport à produire
 
 Un rapport PDF doit contenir :

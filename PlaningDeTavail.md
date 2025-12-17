@@ -20,8 +20,8 @@ Objectif : Mise en place des fondations techniques
 |----------|---------|--------|-----|-------------|
 | US-D1    | AD      | TODO   | 🟩 | Implémenter BitInputStream (lecture bit par bit) |
 | US-D2    | AD      | TODO   | 🟩 | Implémenter BitOutputStream (écriture bit par bit) |
-| US-D3    | AD      | TODO   | 🟥 | Générer les tables de fréquences RGB |
-| US-D4    | AD      | TODO   | 🟥 | Construire l’arbre Huffman |
+| US-D3    | AD      | TODO   | 🟨 | Générer les tables de fréquences RGB |
+| US-D4    | AD      | TODO   | 🟨 | Construire l’arbre Huffman |
 | US-D5    | AA      | TODO   | 🟥 | Générer les codes Huffman |
 | US-D6    | AA      | TODO   | 🟥 | Générer les codes canoniques |
 | US-U5    | YB      | TODO   | 🟥 | Chargement d’image via ImageIO |
@@ -103,11 +103,6 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 | Nom du fichier | Rôle | US |
 |----------------|-------|----|
 | `SavePanel.java` *(optionnel)* | Interface de sauvegarde `.pif` | US-U6 |
-
-### `src/`
-| Nom du fichier | Rôle | US |
-|----------------|-------|----|
-| *(aucun nouveau fichier obligatoire)* | — | — |
 
 
 ---

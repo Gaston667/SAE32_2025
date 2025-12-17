@@ -10,11 +10,17 @@ import java.io.InputStream;
  * des opérations de lecture bit par bit ou par groupes de bits.
  * Elle ne gère ni l'ouverture ni la sélection du fichier source.
  * </p>
- *
+ * 
  * <p>
  * Utilisée notamment pour le décodage des fichiers compressés
  * (ex : format PIF utilisant des codes de Huffman).
  * </p>
+ * 
+ * 
+ * 
+ * @author Algassimou Pellel Diallo
+ * @version 1.0
+ * @since 2025-12-13
  */
 public class BitInputStream {
 
@@ -83,7 +89,7 @@ public class BitInputStream {
      * @return valeur entière correspondant aux bits lus,
      *         ou -1 si la fin du flux est atteinte prématurément
      * @throws IOException si une erreur de lecture survient
-    */
+     */
     public int readBits(int nombreBits) throws IOException {
         int res=0;
         for (int i = 0; i < nombreBits; i++) {
@@ -95,8 +101,6 @@ public class BitInputStream {
         }
         return res;
     }
-
-
 
     /**
      * Ferme le flux d'entrée sous-jacent.

@@ -10,11 +10,13 @@ import java.io.OutputStream;
  * l'écriture de bits individuellement ou par groupes.
  * Les bits sont accumulés afin de former des octets avant écriture.
  * </p>
- *
  * <p>
  * Utilisée notamment pour l'encodage des fichiers compressés
  * (ex : format PIF utilisant des codes de Huffman).
  * </p>
+ * @author Algassimou Pellel Diallo
+ * @version 1.0
+ * @since 2025-12-13
  */
 public class BitOutputStream {
 
@@ -100,7 +102,7 @@ public class BitOutputStream {
         while (this.positionBit >= 0) {
             writeBit(0);
         }
-        this.fluxSortie.flush(); // Force l'écriture dans le flux sous-jacent
+        this.fluxSortie.flush(); // Force l'écriture dans le flux sous-jacent dans le but de vider le buffer
     }
 
     /**

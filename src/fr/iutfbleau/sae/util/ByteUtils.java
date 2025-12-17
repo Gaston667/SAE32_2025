@@ -27,7 +27,7 @@ public final class ByteUtils {
      * </p>
      */
     private ByteUtils() {
-        // empêche l'instanciation
+        // j'empêche l'instanciation
     }
 
     /**
@@ -38,7 +38,7 @@ public final class ByteUtils {
      * </p>
      *
      * @param value valeur entière à convertir (0 ≤ value ≤ 65535)
-     * @return tableau de deux octets : [octetFort, octetFaible]
+     * @return tableau de deux octets : [octetFort, octetFaible] M
      * @throws IllegalArgumentException si la valeur ne tient pas sur 2 octets
      */
     public static byte[] toBytes(int value) {
