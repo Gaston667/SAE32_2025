@@ -192,5 +192,9 @@ public class HuffmanTree {
 }
 
 
+	public Map<Integer,String> getDictionnary(){
+		return this.codes;
+	}
+
 
 }

@@ -3,8 +3,8 @@ package fr.iutfbleau.sae.mhuffman;
 import java.util.*;
 
 public class CanonicalCode{
-	private Map<Character,Integer> codeLenghts;
-	private Map<Character,Integer> canonicalCodes;
+	private Map<Integer,Integer> codeLenghts;
+	private Map<Integer,Integer> canonicalCodes = new HashMap<>();
 
 
 
