@@ -66,7 +66,7 @@ Objectif : Mise en place des fondations techniques
 | Nom du fichier | Rôle | US |
 |----------------|-------|----|
 | `ConverterController.java` | Contrôleur du convertisseur | US-U5, US-D3..D6, US-P1..P3 |
-| `Main.java` | Lancement du convertisseur | — |
+| `Convertisseur.java` | Lancement du convertisseur | — |
 ---
 
 ### Résultat attendu Sprint 1
@@ -178,11 +178,11 @@ Objectif : Finalisation complète + livrable final
 |----------------|-------|
 | `Makefile` | Compilation + génération `.jar` |
 
-### `/doc` (optionnel)
+### `/doc`
 | Nom du fichier | Rôle |
 |----------------|-------|
 | `rapport.pdf` | Livrable final |
-| `uml.puml` | Sources de diagrammes |
+| `UML/___.plantuml` | Sources de diagrammes |
 
 ---
 
