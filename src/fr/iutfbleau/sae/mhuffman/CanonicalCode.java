@@ -1,8 +1,10 @@
+package fr.iutfbleau.sae.mhuffman;
+
 import java.util.*;
 
 public class CanonicalCode{
 	private Map<Character,Integer> codeLenghts;
-	private Map<Character,Integer> CanonicalCodes;
+	private Map<Character,Integer> canonicalCodes;
 
 
 
@@ -16,3 +18,5 @@ public class CanonicalCode{
 		return 0;
 	}
 }
+
+

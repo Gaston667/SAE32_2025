@@ -1,3 +1,5 @@
+package fr.iutfbleau.sae.mhuffman;
+
 /**
  * Représente un nœud de l'arbre de Huffman.
  * <p>
