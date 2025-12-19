@@ -27,8 +27,8 @@ Objectif : Mise en place des fondations techniques
 | US-U5 | YB      | DOING  | 🟨 | Chargement d’image via ImageIO                     |
 | US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
 | US-P1 | AA      | TODO   | 🟥 | Interface simple d’affichage des fréquences        |
-| US-P2 | AD      | DOING  | 🟨 | Interface simple d’affichage Huffman               |
-| US-P3 | AA      | TODO   | 🟥 | Interface simple d’affichage canoniques            |
+| US-P2 | AD      | DONE   | 🟩 | Interface simple d’affichage codes Huffman         |
+| US-P3 | AA      | TODO   | 🟥 | Interface simple d’affichage codes canoniques      |
 
 ## Fichiers à créer – Sprint 1
 
@@ -83,14 +83,14 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 
 | US         | Assigné | Statut |     | Description |
 |------------|---------|--------|-----|-------------|
-| US-D2      | AD      | TODO   | 🟥 | Vérifier BitOutputStream avec flux réel |
+| US-D2      | AA      | TODO   | 🟥 | Vérifier BitOutputStream avec flux réel |
 | US-C5      | AD      | TODO   | 🟥 | Implémenter PIFWriter (header + tables + pixels compressés) |
 | US-U6      | AD      | TODO   | 🟥 | Exporter une image en `.pif` |
 | US-P1      | AA      | TODO   | 🟥 | Finaliser affichage des fréquences |
-| US-P2      | YB      | TODO   | 🟥 | Finaliser affichage codes Huffman |
+| US-P2      | AA      | TODO   | 🟥 | Finaliser affichage codes Huffman |
 | US-P3      | AA      | TODO   | 🟥 | Finaliser affichage codes canoniques |
-| US-U7      | YB      | TODO   | 🟥 | Implémenter l’aperçu (PreviewPanel) |
-| US-D3..D6  | YB      | TODO   | 🟥 | Lier interface convertisseur ↔ compression |
+| US-U7      | AD      | TODO   | 🟥 | Implémenter l’aperçu (PreviewPanel) |
+| US-D3..D6  | YB      | TODO   | 🟥 | Lier interface convertisseur -> compression |
 
 ## Fichiers à créer – Sprint 2
 
@@ -102,7 +102,7 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 ### `src/vconverter/` (complément)
 | Nom du fichier | Rôle | US |
 |----------------|-------|----|
-| `SavePanel.java` *(optionnel)* | Interface de sauvegarde `.pif` | US-U6 |
+| `SavePanel.java` en option a voir  | Interface de sauvegarde `.pif` | US-U6 |
 
 
 ---
