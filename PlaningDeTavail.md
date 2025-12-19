@@ -28,7 +28,7 @@ Objectif : Mise en place des fondations techniques
 | US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
 | US-P1 | AA      | TODO   | 🟥 | Interface simple d’affichage des fréquences        |
 | US-P2 | AD      | DONE   | 🟩 | Interface simple d’affichage codes Huffman         |
-| US-P3 | AA      | TODO   | 🟥 | Interface simple d’affichage codes canoniques      |
+| US-P3 | AA      | TODO   | 🟩 | Interface simple d’affichage codes canoniques      |
 
 ## Fichiers à créer – Sprint 1
 
