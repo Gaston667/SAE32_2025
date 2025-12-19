@@ -20,14 +20,14 @@ Objectif : Mise en place des fondations techniques
 |-------|---------|--------|----|----------------------------------------------------|
 | US-D1 | AD      | DONE   | 🟩 | Implémenter BitInputStream (lecture bit par bit)   |
 | US-D2 | AD      | DONE   | 🟩 | Implémenter BitOutputStream (écriture bit par bit) |
-| US-D3 | AD      | DOING  | 🟨 | Générer les tables de fréquences RGB               |
-| US-D4 | AD      | DOING  | 🟨 | Construire l’arbre Huffman                         |
+| US-D3 | AD      | DONE   | 🟩 | Générer les tables de fréquences RGB               |
+| US-D4 | AD      | DONE   | 🟩 | Construire l’arbre Huffman                         |
 | US-D5 | AA      | DONE   | 🟩 | Générer les codes Huffman                          |
 | US-D6 | AA      | DOING  | 🟨 | Générer les codes canoniques                       |
 | US-U5 | YB      | DOING  | 🟨 | Chargement d’image via ImageIO                     |
 | US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
 | US-P1 | AA      | TODO   | 🟥 | Interface simple d’affichage des fréquences        |
-| US-P2 | AD      | TODO   | 🟥 | Interface simple d’affichage Huffman               |
+| US-P2 | AD      | DOING  | 🟨 | Interface simple d’affichage Huffman               |
 | US-P3 | AA      | TODO   | 🟥 | Interface simple d’affichage canoniques            |
 
 ## Fichiers à créer – Sprint 1
