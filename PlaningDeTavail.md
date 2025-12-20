@@ -26,7 +26,7 @@ Objectif : Mise en place des fondations techniques
 | US-D6 | AA      | DONE  | 🟩 | Générer les codes canoniques                       |
 | US-U5 | YB      | DOING  | 🟨 | Chargement d’image via ImageIO                     |
 | US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
-| US-P1 | AA      | DOING   | 🟨 | Interface simple d’affichage des fréquences        |
+| US-P1 | AA      | DONE   | 🟩 | Interface simple d’affichage des fréquences        |
 | US-P2 | AD      | DONE   | 🟩 | Interface simple d’affichage codes Huffman         |
 | US-P3 | AA      | TODO   | 🟩 | Interface simple d’affichage codes canoniques      |
 
