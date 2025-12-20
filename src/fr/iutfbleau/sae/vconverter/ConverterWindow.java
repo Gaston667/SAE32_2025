@@ -114,8 +114,8 @@ public class ConverterWindow extends JFrame {
      * au panneau dédié de rafraîchir son affichage.
      * </p>
      */
-    public void setFrequencyTable() {
-        frequencyTablePanel.updateFrequencies();
+    public void setFrequencyTable(int[] freqR,int[] freqG,int[] freqB) {
+        frequencyTablePanel.updateFrequencies(freqR,freqG,freqB);
     }
 
     /**

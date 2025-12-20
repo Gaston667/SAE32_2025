@@ -22,8 +22,31 @@ public class Convertisseur {
         codesBleu.put(255, "0");
         codesBleu.put(128, "10");
 
+        // Exemple d'utilisation pour les tables de fréquence : ne pas tenir compte des valeurs !!
+
+        int[] freqR = new int[256];
+        freqR[0] = 20078;
+        freqR[1] = 4789622;
+        // ........
+        freqR[155] = 2246666;
+
+        int[] freqG = new int[256];
+        freqG[0] = 1255752;
+        freqG[2] = 622;
+        // ........
+        freqG[200] = 0;
+
+
+        int[] freqB = new int[256];
+        freqB[3] = 12;
+        // .....
+
+        freqB[100] = 212;
+
+
         // Appeler la méthode sur l'instance de la fenêtre
         window.setCanonicalTable(codesRouge, codesVert, codesBleu);
+        window.setFrequencyTable(freqR,freqG,freqB);
         System.out.println("DLKSLDKSLKDSLKSLKSLDKSLDKLSdkslkdl");
     }
 }
