@@ -16,6 +16,7 @@ public class CanonicalCode{
 
 		// ici on comparer par longueur de la valeur ou sinon par la clé
 		// type générique pour éviter les erreurs de compilation !!!
+		// referencement de méthode : passer une méthode déja existante
         liste.sort(Comparator.<Map.Entry<Integer,Integer>>comparingInt(Map.Entry::getValue)
                             .thenComparing(Map.Entry::getKey));
 
