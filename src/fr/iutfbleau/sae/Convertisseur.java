@@ -1,9 +1,7 @@
 package fr.iutfbleau.sae;
-import java.io.File;
 import java.util.HashMap;
 import java.util.Map;
 
-import fr.iutfbleau.sae.vconverter.CodeTablePanel;
 import fr.iutfbleau.sae.vconverter.ConverterWindow;
 public class Convertisseur {
     public static void main(String[] args) {

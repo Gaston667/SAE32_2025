@@ -23,7 +23,7 @@ Objectif : Mise en place des fondations techniques
 | US-D3 | AD      | DONE   | 🟩 | Générer les tables de fréquences RGB               |
 | US-D4 | AD      | DONE   | 🟩 | Construire l’arbre Huffman                         |
 | US-D5 | AA      | DONE   | 🟩 | Générer les codes Huffman                          |
-| US-D6 | AA      | DONE  | 🟩 | Générer les codes canoniques                       |
+| US-D6 | AA      | DONE   | 🟩 | Générer les codes canoniques                       |
 | US-U5 | YB      | DOING  | 🟨 | Chargement d’image via ImageIO                     |
 | US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
 | US-P1 | AA      | DONE   | 🟩 | Interface simple d’affichage des fréquences        |
@@ -84,12 +84,12 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 | US         | Assigné | Statut |     | Description |
 |------------|---------|--------|-----|-------------|
 | US-D2      | AA      | TODO   | 🟥 | Vérifier BitOutputStream avec flux réel |
-| US-C5      | AD      | TODO   | 🟥 | Implémenter PIFWriter (header + tables + pixels compressés) |
+| US-C5      | AD      | DOING  | 🟨 | Implémenter PIFWriter (header + tables + pixels compressés) |
 | US-U6      | AD      | TODO   | 🟥 | Exporter une image en `.pif` |
 | US-P1      | AA      | TODO   | 🟥 | Finaliser affichage des fréquences |
 | US-P2      | AA      | TODO   | 🟥 | Finaliser affichage codes Huffman |
 | US-P3      | AA      | TODO   | 🟥 | Finaliser affichage codes canoniques |
-| US-U7      | AD      | TODO   | 🟥 | Implémenter l’aperçu (PreviewPanel) |
+| US-U7      | AD      | DOING  | 🟨 | Implémenter l’aperçu (PreviewPanel) |
 | US-D3..D6  | YB      | TODO   | 🟥 | Lier interface convertisseur -> compression |
 
 ## Fichiers à créer – Sprint 2
@@ -143,10 +143,7 @@ Objectif : Lecture du fichier `.pif` + visualisateur opérationnel
 |----------------|-------|----|
 | `SavePanel.java` *(optionnel)* | Interface de sauvegarde `.pif` | US-U6 |
 
-### `src/`
-| Nom du fichier | Rôle | US |
-|----------------|-------|----|
-| *(aucun nouveau fichier obligatoire)* | — | — |
+
 
 ---
 
