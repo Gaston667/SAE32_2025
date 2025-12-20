@@ -1,4 +1,4 @@
-package    fr.iutfbleau.sae;
+package fr.iutfbleau.sae.mimage;
 
 public class Pixel{
     private int r;
