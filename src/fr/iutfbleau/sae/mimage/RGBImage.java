@@ -4,7 +4,15 @@ public class RGBImage {
 
     private int width;
     private int height;
-    private Pixel [] pixels
+    private Pixel [] pixels;
+
+    public RGBImage (int lar, int haut){
+        this.width=lar;
+        this.height=haut;
+        int[][] matrice = new int[this.width][this.height];
+    }
+
+
 
     public int getWidth() {
         return width;

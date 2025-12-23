@@ -24,11 +24,11 @@ Objectif : Mise en place des fondations techniques
 | US-D4 | AD      | DONE   | 🟩 | Construire l’arbre Huffman                         |
 | US-D5 | AA      | DONE   | 🟩 | Générer les codes Huffman                          |
 | US-D6 | AA      | DONE   | 🟩 | Générer les codes canoniques                       |
-| US-U5 | YB      | DOING  | 🟨 | Chargement d’image via ImageIO                     |
-| US-D8 | YB      | TODO   | 🟥 | Structure RGBImage + Pixel                         |
+| US-U5 | YB      | DONE   | 🟩 | Chargement d’image via ImageIO                     |
+| US-D8 | YB      | DONE   | 🟩 | Structure RGBImage + Pixel                         |
 | US-P1 | AA      | DONE   | 🟩 | Interface simple d’affichage des fréquences        |
 | US-P2 | AD      | DONE   | 🟩 | Interface simple d’affichage codes Huffman         |
-| US-P3 | AA      | TODO   | 🟩 | Interface simple d’affichage codes canoniques      |
+| US-P3 | AA      | DONE   | 🟩 | Interface simple d’affichage codes canoniques      |
 
 ## Fichiers à créer – Sprint 1
 
