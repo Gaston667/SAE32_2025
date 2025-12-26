@@ -15,9 +15,10 @@ public class ConverterController {
         BufferedImage image;
         try {
             image = ImageIO.read(f);
-        } catch (IOExeption e){
+        } catch (IOException e){
             return null;
         }
         return image;
     
+    }
 }

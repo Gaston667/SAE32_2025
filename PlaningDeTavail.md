@@ -85,7 +85,7 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 |------------|---------|--------|-----|-------------|
 | US-D2      | AA      | TODO   | 🟥 | Vérifier BitOutputStream avec flux réel |
 | US-C5      | AD      | DOING  | 🟨 | Implémenter PIFWriter (header + tables + pixels compressés) |
-| US-U6      | AD      | TODO   | 🟥 | Exporter une image en `.pif` |
+| US-U6      | AD      | DOING  | 🟨 | Exporter une image en `.pif` |
 | US-P1      | AA      | TODO   | 🟥 | Finaliser affichage des fréquences |
 | US-P2      | AA      | TODO   | 🟥 | Finaliser affichage codes Huffman |
 | US-P3      | AA      | TODO   | 🟥 | Finaliser affichage codes canoniques |

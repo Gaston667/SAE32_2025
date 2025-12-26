@@ -45,6 +45,36 @@ $(BIN):
 $(DOC):
 	mkdir -p $(DOC)
 
+#Compilation des classe de mhuffman
+$(BIN)/$(PKG_PATH)/mhuffman/CanonicalCode.class: $(BIN) \
+	$(SRC)/$(PKG_PATH)/mhuffman/CanonicalCode.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mhuffman/CanonicalCode.java
+	
+$(BIN)/$(PKG_PATH)/mhuffman/FrequencyTable.class: $(BIN) \
+	$(BIN)/$(PKG_PATH)/mimage/RGBImage.class \
+	$(SRC)/$(PKG_PATH)/mhuffman/FrequencyTable.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mhuffman/FrequencyTable.java
+
+$(BIN)/$(PKG_PATH)/mhuffman/HuffmanTree.class: $(BIN) \
+	$(BIN)/$(PKG_PATH)/mhuffman/HuffmanNode.class \
+	$(BIN)/$(PKG_PATH)/mhuffman/HuffmanTree.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mhuffman/HuffmanTree.java
+
+$(BIN)/$(PKG_PATH)/mhuffman/HuffmanNode.class: $(BIN) \
+	$(SRC)/$(PKG_PATH)/mhuffman/HuffmanNode.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mhuffman/HuffmanNode.java
+
+
+# Compilation des classe mimages
+$(BIN)/$(PKG_PATH)/mimage/RGBImage.class: $(BIN) \
+	$(BIN)/$(PKG_PATH)/mimage/Pixel.class \
+	$(BIN)/$(PKG_PATH)/mimage/RGBImage.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mimage/RGBImage.java
+
+$(BIN)/$(PKG_PATH)/mimage/Pixel.class: $(BIN) \
+	$(SRC)/$(PKG_PATH)/mimage/Pixel.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mimage/Pixel.java
+
 #Compilation de l'interface graphique je compile converterWindow
 $(BIN)/$(PKG_PATH)/vconverter/ConverterWindow.class: $(BIN) \
 	$(BIN)/$(PKG_PATH)/vconverter/ImagePreviewPanel.class \
@@ -58,32 +88,31 @@ $(BIN)/$(PKG_PATH)/vconverter/ConverterWindow.class: $(BIN) \
 $(BIN)/$(PKG_PATH)/vconverter/ImagePreviewPanel.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/vconverter/ImagePreviewPanel.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/vconverter/ImagePreviewPanel.java
-
 $(BIN)/$(PKG_PATH)/vconverter/FrequencyTablePanel.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/vconverter/FrequencyTablePanel.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/vconverter/FrequencyTablePanel.java
-
 $(BIN)/$(PKG_PATH)/vconverter/CodeTablePanel.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/vconverter/CodeTablePanel.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/vconverter/CodeTablePanel.java
+
+
+# Compilation des classes mpif 
 
 
 #Compilation des classes util
 $(BIN)/$(PKG_PATH)/util/Config.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/util/Config.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/Config.java
-
 $(BIN)/$(PKG_PATH)/util/ByteUtils.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/util/ByteUtils.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/ByteUtils.java
-
 $(BIN)/$(PKG_PATH)/util/BitInputStream.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/util/BitInputStream.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/BitInputStream.java
-
 $(BIN)/$(PKG_PATH)/util/BitOutputStream.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/util/BitOutputStream.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/BitOutputStream.java
+
 
 
 # Exécution 
