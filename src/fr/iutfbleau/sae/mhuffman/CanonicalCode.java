@@ -16,7 +16,10 @@ public class CanonicalCode{
 		List<Map.Entry<Integer, String>> liste  = new ArrayList<>(codesHuffman.entrySet());
 
 		// ici on comparer par longueur de la valeur ou sinon par la clé
-        	
+
+
+
+        // =============== ATTENTION CLASSE ANONYME !!!!!!! ================
         Collections.sort(liste, new Comparator<Map.Entry<Integer, String>>() {
             @Override
             public int compare(Map.Entry<Integer, String> arg1 ,Map.Entry<Integer, String> arg2) {

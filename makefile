@@ -81,7 +81,6 @@ $(BIN)/$(PKG_PATH)/vconverter/ConverterWindow.class: $(BIN) \
 	$(BIN)/$(PKG_PATH)/vconverter/ImagePreviewPanel.class \
 	$(BIN)/$(PKG_PATH)/vconverter/FrequencyTablePanel.class \
 	$(BIN)/$(PKG_PATH)/vconverter/CodeTablePanel.class \
-	$(BIN)/$(PKG_PATH)/util/Config.class \
 	$(SRC)/$(PKG_PATH)/vconverter/ConverterWindow.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/vconverter/ConverterWindow.java
 
@@ -112,9 +111,6 @@ $(BIN)/$(PKG_PATH)/ConverterController.class: $(BIN) \
 
 
 #Compilation des classes util
-$(BIN)/$(PKG_PATH)/util/Config.class: $(BIN) \
-	$(SRC)/$(PKG_PATH)/util/Config.java
-	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/Config.java
 $(BIN)/$(PKG_PATH)/util/ByteUtils.class: $(BIN) \
 	$(SRC)/$(PKG_PATH)/util/ByteUtils.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/util/ByteUtils.java

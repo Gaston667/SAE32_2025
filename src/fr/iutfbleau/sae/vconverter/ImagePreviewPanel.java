@@ -18,8 +18,8 @@ public class ImagePreviewPanel extends JPanel {
 
     // je donne une taille préférée au panel
     public ImagePreviewPanel() {
-        this.setPreferredSize(new Dimension(800, 300));
-        this.setMinimumSize(new Dimension(800, 300));
+        this.setPreferredSize(new Dimension(600, 800));
+        this.setMinimumSize(new Dimension(600, 800));
     }
 
 
