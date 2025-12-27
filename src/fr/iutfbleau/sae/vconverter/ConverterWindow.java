@@ -1,5 +1,4 @@
 package fr.iutfbleau.sae.vconverter;
-
 import fr.iutfbleau.sae.util.Config;
 import java.awt.*;
 import java.util.Map;
