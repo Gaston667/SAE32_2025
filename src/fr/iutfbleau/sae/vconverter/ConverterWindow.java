@@ -1,10 +1,10 @@
 package fr.iutfbleau.sae.vconverter;
 
-import javax.swing.*;
+import fr.iutfbleau.sae.util.Config;
 import java.awt.*;
 import java.util.Map;
-
-import fr.iutfbleau.sae.util.Config;
+import javax.swing.*;
+import java.awt.image.BufferedImage;
 
 /**
  * Fenêtre principale du convertisseur.
@@ -101,7 +101,7 @@ public class ConverterWindow extends JFrame {
      *
      * @param img image à afficher
      */
-    public void setImagePreview(Object img) {
+    public void setImagePreview(BufferedImage img) {
         imagePreviewPanel.setImage(img);
     }
 

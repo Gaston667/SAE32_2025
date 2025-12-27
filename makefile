@@ -31,6 +31,7 @@ all: \
 # Compilation des classes main
 $(BIN)/$(PKG_PATH)/Convertisseur.class: $(BIN) \
 	$(BIN)/$(PKG_PATH)/vconverter/ConverterWindow.class \
+	$(BIN)/$(PKG_PATH)/ConverterController.class \
 	$(SRC)/$(PKG_PATH)/Convertisseur.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/Convertisseur.java
 
@@ -68,7 +69,7 @@ $(BIN)/$(PKG_PATH)/mhuffman/HuffmanNode.class: $(BIN) \
 # Compilation des classe mimages
 $(BIN)/$(PKG_PATH)/mimage/RGBImage.class: $(BIN) \
 	$(BIN)/$(PKG_PATH)/mimage/Pixel.class \
-	$(BIN)/$(PKG_PATH)/mimage/RGBImage.java
+	$(SRC)/$(PKG_PATH)/mimage/RGBImage.java
 	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/mimage/RGBImage.java
 
 $(BIN)/$(PKG_PATH)/mimage/Pixel.class: $(BIN) \
@@ -97,6 +98,17 @@ $(BIN)/$(PKG_PATH)/vconverter/CodeTablePanel.class: $(BIN) \
 
 
 # Compilation des classes mpif 
+
+
+# Compilation du controleur
+$(BIN)/$(PKG_PATH)/ConverterController.class: $(BIN) \
+	$(BIN)/$(PKG_PATH)/mimage/Pixel.class \
+	$(BIN)/$(PKG_PATH)/mimage/RGBImage.class \
+	$(BIN)/$(PKG_PATH)/mhuffman/FrequencyTable.class \
+	$(BIN)/$(PKG_PATH)/mhuffman/CanonicalCode.class \
+	$(BIN)/$(PKG_PATH)/vconverter/ConverterWindow.class \
+	$(SRC)/$(PKG_PATH)/ConverterController.java
+	$(JAVAC) -cp $(BIN) -d $(BIN) $(SRC)/$(PKG_PATH)/ConverterController.java
 
 
 #Compilation des classes util

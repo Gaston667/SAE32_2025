@@ -7,6 +7,10 @@ public class Convertisseur {
     public static void main(String[] args) {
         // Créer et stocker la référence à la fenêtre
         ConverterWindow window = new ConverterWindow();
+
+        // je la passe au controleur
+        ConverterController controller = new ConverterController(window);
+        controller.loadImage("C:\\Magasin\\COURS\\BUT2\\SAES3\\SAE32_2025\\temp");
         
         // Exemple d'utilisation pour les codes Huffman
         Map<Integer, String> codesRouge = new HashMap<>();

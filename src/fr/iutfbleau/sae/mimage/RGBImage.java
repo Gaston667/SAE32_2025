@@ -4,15 +4,13 @@ public class RGBImage {
 
     private int width;
     private int height;
-    private Pixel [] pixels;
+    private Pixel [][] pixels;
 
     public RGBImage (int lar, int haut){
         this.width=lar;
         this.height=haut;
-        int[][] matrice = new int[this.width][this.height];
+        this.pixels = new Pixel[this.width][this.height];
     }
-
-
 
     public int getWidth() {
         return width;
@@ -22,11 +20,11 @@ public class RGBImage {
         return height;
     }
 
-    public Pixel[] getPixels() {
-        return pixels;
+    public void setPixel(int x, int y, Pixel p) {
+        this.pixels[x][y] = p;
     }
 
-    public void setPixels(Pixel[] pixels) {
-        this.pixels = pixels;
+    public Pixel getPixel(int x, int y) {
+        return this.pixels[x][y];
     }
 }
