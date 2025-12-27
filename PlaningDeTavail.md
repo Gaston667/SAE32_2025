@@ -83,12 +83,12 @@ Objectif : Écriture du format `.pif` + finalisation convertisseur
 
 | US         | Assigné | Statut |     | Description |
 |------------|---------|--------|-----|-------------|
-| US-D2      | AA      | TODO   | 🟥 | Vérifier BitOutputStream avec flux réel |
+| US-D2      | AA      | DONE   | 🟩 | Vérifier BitOutputStream avec flux réel |
 | US-C5      | AD      | DOING  | 🟨 | Implémenter PIFWriter (header + tables + pixels compressés) |
 | US-U6      | AD      | DOING  | 🟨 | Exporter une image en `.pif` |
-| US-P1      | AA      | TODO   | 🟥 | Finaliser affichage des fréquences |
-| US-P2      | AA      | TODO   | 🟥 | Finaliser affichage codes Huffman |
-| US-P3      | AA      | TODO   | 🟥 | Finaliser affichage codes canoniques |
+| US-P1      | AA      | DONE   | 🟩 | Finaliser affichage des fréquences |
+| US-P2      | AA      | DONE   | 🟩 | Finaliser affichage codes Huffman |
+| US-P3      | AA      | DONE   | 🟩 | Finaliser affichage codes canoniques |
 | US-U7      | AD      | DOING  | 🟨 | Implémenter l’aperçu (PreviewPanel) |
 | US-D3..D6  | YB      | TODO   | 🟥 | Lier interface convertisseur -> compression |
 

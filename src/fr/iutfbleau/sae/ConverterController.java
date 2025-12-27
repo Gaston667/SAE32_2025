@@ -77,4 +77,8 @@ public class ConverterController {
             e.printStackTrace();
         }
     }
+
+    public RGBImage getImage(){
+        return this.image;
+    }
 }

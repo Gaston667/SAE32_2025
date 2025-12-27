@@ -1,6 +1,11 @@
 package fr.iutfbleau.sae;
 import java.util.HashMap;
 import java.util.Map;
+import fr.iutfbleau.sae.mhuffman.FrequencyTable;
+import fr.iutfbleau.sae.mhuffman.HuffmanNode;
+import fr.iutfbleau.sae.mhuffman.HuffmanTree;
+import fr.iutfbleau.sae.mhuffman.CanonicalCode;
+import fr.iutfbleau.sae.mimage.*;
 
 import fr.iutfbleau.sae.vconverter.ConverterWindow;
 public class Convertisseur {
@@ -10,10 +15,15 @@ public class Convertisseur {
 
         // je la passe au controleur
         ConverterController controller = new ConverterController(window);
-        controller.loadImage("C:\\Magasin\\COURS\\BUT2\\SAES3\\SAE32_2025\\temp");
-        
+        //controller.loadImage("C:\\Magasin\\COURS\\BUT2\\SAES3\\SAE32_2025\\temp"); 
+        // à changer selon votre OS en conséquence !
+        String s = "temp/photo.jpg";
+        controller.loadImage(s);
+        RGBImage image = controller.getImage();
+
+
         // Exemple d'utilisation pour les codes Huffman
-        Map<Integer, String> codesRouge = new HashMap<>();
+        /*Map<Integer, String> codesRouge = new HashMap<>();
         codesRouge.put(255, "1010");
         codesRouge.put(128, "010");
 
@@ -43,12 +53,46 @@ public class Convertisseur {
         freqB[3] = 12;
         // .....
 
-        freqB[100] = 212;
+        freqB[100] = 212;*/
 
 
-        // Appeler la méthode sur l'instance de la fenêtre
-        window.setCanonicalTable(codesRouge, codesVert, codesBleu);
+        // Appeler la méthode sur l'instance de la fenêtre 
+        // Essayons d'appeler les méthodes sur une vrai image désormais :
+
+        // Premierement essayons la table de fréquence : 
+
+
+        FrequencyTable frequence = new FrequencyTable();
+        frequence.computeFromImage(image);
+        int[] freqR = frequence.getRed();
+        int[] freqG = frequence.getGreen();
+        int[] freqB = frequence.getBlue();
         window.setFrequencyTable(freqR,freqG,freqB);
-        System.out.println("DLKSLDKSLKDSLKSLKSLDKSLDKLSdkslkdl");
+
+        // Passons désormais aux codes Huffman : 
+
+        HuffmanTree arbreR = new HuffmanTree(freqR);
+        Map<Integer,String> codesHuffR = arbreR.generateCodes();
+
+        HuffmanTree arbreG = new HuffmanTree(freqG);
+        Map<Integer,String> codesHuffG = arbreG.generateCodes();
+
+        HuffmanTree arbreB = new HuffmanTree(freqB);
+        Map<Integer,String> codesHuffB = arbreB.generateCodes();
+        window.setHuffmanTable(codesHuffR,codesHuffG,codesHuffB);
+
+        // Passons désormais aux codes canoniques : 
+
+        CanonicalCode codeCanoniques = new CanonicalCode();
+
+        Map<Integer,String> codesCanoniqueRouges = codeCanoniques.generateCodes(codesHuffR);
+        Map<Integer,String> codesCanoniqueGreen = codeCanoniques.generateCodes(codesHuffG);
+        Map<Integer,String> codesCanoniqueBleu = codeCanoniques.generateCodes(codesHuffB);
+
+        window.setCanonicalTable(codesCanoniqueRouges, codesCanoniqueGreen, codesCanoniqueBleu);
+        
+
+
+        //System.out.println("DLKSLDKSLKDSLKSLKSLDKSLDKLSdkslkdl");
     }
 }

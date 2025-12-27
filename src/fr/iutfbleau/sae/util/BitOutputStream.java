@@ -1,5 +1,5 @@
-package fr.iutfbleu.sae.util;
-
+package fr.iutfbleau.sae.util;
+import fr.iutfbleau.sae.util.BitOutputStream;
 import java.io.IOException;
 import java.io.OutputStream;
 

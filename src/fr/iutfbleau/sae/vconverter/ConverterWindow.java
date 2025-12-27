@@ -129,7 +129,7 @@ public class ConverterWindow extends JFrame {
     public void setHuffmanTable(Map<Integer, String> codesRouge,
         Map<Integer, String> codesVert, 
         Map<Integer, String> codesBleu) {
-        codeTablePanel.updateCanonicalCodes(codesRouge, codesVert, codesBleu);
+        codeTablePanel.updateCodes(codesRouge, codesVert, codesBleu);
     }
 
     /**
@@ -144,6 +144,6 @@ public class ConverterWindow extends JFrame {
     public void setCanonicalTable(Map<Integer, String> codesRouge,
      Map<Integer, String> codesVert, 
      Map<Integer, String> codesBleu) {
-        codeTablePanel.updateCodes(codesRouge, codesVert, codesBleu);
+        codeTablePanel.updateCanonicalCodes(codesRouge, codesVert, codesBleu);
     }
 }
