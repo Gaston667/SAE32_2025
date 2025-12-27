@@ -106,12 +106,6 @@ public class ConverterWindow extends JFrame {
 
     /**
      * Met à jour l’affichage des tables de fréquences.
-     *
-     * <p>
-     * Les fréquences sont déjà calculées avant l’appel
-     * de cette méthode. La fenêtre se contente de demander
-     * au panneau dédié de rafraîchir son affichage.
-     * </p>
      */
     public void setFrequencyTable(int[] freqR,int[] freqG,int[] freqB) {
         frequencyTablePanel.updateFrequencies(freqR,freqG,freqB);
@@ -121,7 +115,6 @@ public class ConverterWindow extends JFrame {
      * Met à jour l’affichage des codes Huffman.
      *
      * <p>
-     * Cette méthode ne génère aucun code.
      * Elle permet uniquement d’afficher les codes
      * qui ont été produits par la partie traitement.
      * </p>
@@ -137,8 +130,7 @@ public class ConverterWindow extends JFrame {
      *
      * <p>
      * Les codes canoniques sont transmis au panneau
-     * chargé de leur affichage. Aucune vérification
-     * ni transformation n’est effectuée ici.
+     * chargé de leur affichage.
      * </p>
      */
     public void setCanonicalTable(Map<Integer, String> codesRouge,
